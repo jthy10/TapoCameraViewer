@@ -75,7 +75,7 @@ cd TapoCameraViewer
 Start it (double-click the exe, the app menu entry, or `tapo-camera-viewer`). It opens http://127.0.0.1:8765 in your browser. The first time, it asks for:
 
 - **Camera account username/password**: the one from step 1. Required.
-- **Tapo app password** (optional): your normal TP-Link ID password. Only needed for privacy mode, night vision, LED, detection toggles, siren and reboot. Video and pan/tilt work without it.
+- **Tapo app password** (optional): your normal TP-Link ID password. Only needed for privacy mode, night vision, LED, detection toggles, siren and reboot. Video and pan/tilt work without it. If you run from source, these controls also need Python 3.11 or newer.
 - **Camera IPs** (optional): if auto-discovery doesn't find your camera, put its IP here. You can find it in the Tapo app under camera settings → Device Info.
 
 It keeps scanning in the background, so a camera that's unplugged or rebooting shows up again on its own.
