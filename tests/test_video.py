@@ -151,6 +151,7 @@ class VideoTest(unittest.TestCase):
 
 
 class LibraryTest(unittest.TestCase):
+    @unittest.skipIf(sys.version_info < (3, 11), "pytapo's own libraries need Python 3.11")
     def test_pytapo_still_has_what_the_controls_use(self):
         with open(app.__file__, encoding="utf-8") as f:
             source = f.read()
