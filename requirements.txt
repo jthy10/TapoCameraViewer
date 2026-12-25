@@ -1,4 +1,5 @@
-imageio-ffmpeg==0.6.0
+imageio-ffmpeg==0.8.2; python_version >= "3.10"
+imageio-ffmpeg==0.6.0; python_version < "3.10"
 keyring==25.7.0
 psutil==7.2.2
-pytapo==3.4.19
+pytapo==3.4.46
